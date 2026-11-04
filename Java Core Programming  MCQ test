@@ -1,0 +1,126 @@
+Java Core Programming 
+Section 1: Classes & Objects (1–10)
+
+1	B) new
+2	B) A blueprint/template for objects
+3	B) Heap Memory
+4	C) null
+5	C) Unlimited (subject to memory)
+6	B) Values of its attributes/fields
+7	A) They have no name
+8	B) Eligible for Garbage Collection
+9	B) Dot (.) operator
+10	A) Yes
+
+Section 2: Constructors (11–20)
+
+11	D) Constructors have no return type
+12	B) When no constructors are defined
+13	B) this()
+14	B) First statement only
+15	B) No
+16	B) Multiple constructors with different parameters
+17	B) Parameterized constructor
+18	B) Compilation error
+19	B) Yes, prevents external instantiation
+20	B) Initialize instance variables
+
+Section 3: Encapsulation (21–30)
+
+21	B) Wrapping data and methods into a single unit
+22	B) Private variables and getters/setters
+23	D) private
+24	B) Class with only getter methods
+25	C) void
+26	B) Data hiding and control over validation
+27	A) Encapsulation may be compromised
+28	B) Private fields with public getters/setters
+29	C)
+30	B) No, instance fields require non-static methods
+
+Section 4: Methods & Method Overloading (31–40)
+
+31	B) Method name + Parameter list
+32	B) No, causes compilation error
+33	C) Ellipsis (...)
+34	B) void
+35	
+37	C) final
+38	B) String[] args
+39	B) StackOverflowError
+40	B) No
+
+Section 5: Local & Instance/Global Variables (41–50)
+
+41	B) Stack Memory
+42	C) No default value (causes error)
+43	B) public
+44	
+45	B) As long as the class is loaded
+46	B) Variable Shadowing
+47	
+48	
+49	B) false
+50	C) final
+
+Section 6: Decision Making (51–60)
+
+51	B) boolean
+52	C) double
+53	
+54	B) No
+55	A) Yes
+56	B) &&
+57	B) No, results in compile error
+58	B) String
+59	B) Nothing executes; exits switch
+60	B) Prints OK
+
+Section 7: Loops & Iterations (61–75)
+
+61	C) do-while loop
+62	B) Loop runs 3 times doing nothing
+63	C) break
+64	B) Skips current iteration and moves to next
+65	B) For-Each loop
+66	D) All parts are optional
+67	A) for(;)
+68	B) Code inside block never executes
+69	B) Breaks out of the specific labeled outer loop
+70	
+71	C) Only within the loop
+72	B) 5 times
+73	B) while(cond);
+74	A) Yes
+75
+
+Section 8: Scanner Class & Input Operations (76–85)
+
+76	C) java.util
+77	B) new Scanner(System.in)
+78	B) nextLine()
+79	A) next()
+80	
+81	B) sc.close()
+82	
+83	B) Reads leftover newline character
+84
+85	A) System.in
+
+Section 9: Core Language Fundamentals (86–100)
+ 
+86	
+87	B) 4 bytes (32 bits)
+88	B) java.lang.Object
+89	D) main
+90	B) .class
+91	B) JVM
+92	B) Narrowing conversion using (type)
+93	
+94	
+95	A) Current class object reference
+96	C) instanceof
+97	B) Only nested/inner classes can
+98	B) false
+99	B) // Comment
+100	C) finally
