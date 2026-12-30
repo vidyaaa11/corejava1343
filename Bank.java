@@ -1,40 +1,67 @@
 package com.tka;
-
+import java.util.Scanner;
 public class Bank {
-	
-	    public static void main(String[] args) {
-	        int account_Id = 101;
-        String account_Holder_Name = "Vidya Jangale";
-	        long account_Number = 1234567890l;
-	        String account_Type = "Savings";
-	        double account_Balance = 50000;
-	        String bank_Name = "State Bank of India";
-	        String branch_Name = "Pune";
-	        String ifsc_Code = "SBIN0001234";
-	        long mobile_Number = 9529009727l;
-	        String email_Id = "vidya@gmail.com";
-	        String address = "Pune";
-	        String city = "Pune";
-	        String state = "Maharashtra";
-	        String nominee_Name = "Vaibhavi Jangale";
-	        String account_Status = "Active";
+    public static void main(String[] args) {
 
-	        System.out.println("---- Bank Account Information ----");
-	        System.out.println("Account Id - " + account_Id);
-	        System.out.println("Account Holder Name - " + account_Holder_Name);
-	        System.out.println("Account Number - " + account_Number);
-	        System.out.println("Account Type - " + account_Type);
-	        System.out.println("Account Balance - " + account_Balance);
-	        System.out.println("Bank Name - " + bank_Name);
-	        System.out.println("Branch Name - " + branch_Name);
-	        System.out.println("IFSC Code - " + ifsc_Code);
-	        System.out.println("Mobile Number - " + mobile_Number);
-	        System.out.println("Email Id - " + email_Id);
-	        System.out.println("Address - " + address);
-	        System.out.println("City - " + city);
-	        System.out.println("State - " + state);
-	        System.out.println("Nominee Name - " + nominee_Name);
-	        System.out.println("Account Status - " + account_Status);
-	    }
-	
+        Scanner sc = new Scanner(System.in);
+
+        double balance = 10000;
+        int choice;
+
+        do {
+            System.out.println("\nWelcome to Bank Management System");
+            System.out.println("1. Check Balance");
+            System.out.println("2. Deposit Money");
+            System.out.println("3. Withdraw Money");
+            System.out.println("4. Exit");
+
+            System.out.print("Enter your choice: ");
+            choice = sc.nextInt();
+
+            switch (choice) {
+
+            case 1:
+                System.out.println("Current Balance: Rs. " + balance);
+                break;
+
+            case 2:
+                System.out.print("Enter deposit amount: ");
+                double deposit = sc.nextDouble();
+
+                if (deposit > 0) {
+                    balance = balance + deposit;
+                    System.out.println("Amount Deposited Successfully!");
+                    System.out.println("Updated Balance: Rs. " + balance);
+                } else {
+                    System.out.println("Invalid Amount!");
+                }
+                break;
+
+            case 3:
+                System.out.print("Enter withdrawal amount: ");
+                double withdraw = sc.nextDouble();
+
+                if (withdraw > 0 && withdraw <= balance) {
+                    balance = balance - withdraw;
+                    System.out.println("Amount Withdrawn Successfully!");
+                    System.out.println("Remaining Balance: Rs. " + balance);
+                } else {
+                    System.out.println("Insufficient Balancet!");
+                }
+                break;
+
+            case 4:
+                System.out.println("Thank you for using our banking system!");
+                break;
+
+            default:
+                System.out.println("Invalid Choice!");
+            }
+
+        } while (choice != 4);
+
+        sc.close();
+    }
 }
+
+
